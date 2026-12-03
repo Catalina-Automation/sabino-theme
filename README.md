@@ -73,10 +73,15 @@ Ghostty follows the system between the two. Use `theme = Sabino Night` to pin on
 
 ## Rex
 
-Rex runs on libghostty and imports Ghostty and iTerm2 color schemes, so it takes the
-same files. Settings › Themes › Import, then pick `ghostty/Sabino Day` and
-`ghostty/Sabino Night` (or the two `.itermcolors` files in `iterm2/`), and select
-the one you want.
+`rex/` holds a Lua script per variant that sets Sabino as the default colors of every
+open terminal, then of each new one. Rex scripts can listen for events and the config
+file can't, so run it once each time the Rex server starts:
+
+    rex do --all rex/sabino-night.lua
+
+Use `rex/sabino-day.lua` for Day. Rex doesn't tell scripts the system appearance, so
+the script pins one variant; run the other to switch. Rex can also import the
+`ghostty/` or `iterm2/` files under Settings › Themes, if you'd rather pick Sabino there.
 
 ## Orca
 
