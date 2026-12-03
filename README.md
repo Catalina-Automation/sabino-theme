@@ -71,6 +71,13 @@ Then in `~/.config/ghostty/config`:
 
 Ghostty follows the system between the two. Use `theme = Sabino Night` to pin one.
 
+## Rex
+
+Rex runs on libghostty and imports Ghostty and iTerm2 color schemes, so it takes the
+same files. Settings › Themes › Import, then pick `ghostty/Sabino Day` and
+`ghostty/Sabino Night` (or the two `.itermcolors` files in `iterm2/`), and select
+the one you want.
+
 ## Orca
 
 `orca/` is an Orca plugin (Orca 1.4.246 or later) carrying both app themes, with
