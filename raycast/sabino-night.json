@@ -5,8 +5,8 @@
   "name": "Sabino Night",
   "appearance": "dark",
   "colors": {
-    "background": "#180c22",
-    "backgroundSecondary": "#180c22",
+    "background": "#1c0c1c",
+    "backgroundSecondary": "#1c0c1c",
     "text": "#f1eadb",
     "selection": "#f08eb4",
     "loader": "#f08eb4",

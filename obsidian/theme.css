@@ -5,7 +5,7 @@
    Sabino Night follows Appearance › Dark. Set Appearance to "Adapt to
    system" to move between them with the OS.
 
-     background   #FBF6EC / #180C22
+     background   #FBF6EC / #1C0C1C
      foreground   #0F1612 / #F1EADB
      accent       #8E2152 / #F08EB4
      cursor       #8E2152 / #F08EB4
@@ -236,20 +236,20 @@
   --color-purple-rgb: 230, 148, 187;
   --color-pink-rgb: 245, 196, 218;
 
-  --color-base-00: #1d1028;
-  --color-base-05: #22142f;
-  --color-base-10: #241632;
-  --color-base-20: #291937;
-  --color-base-25: #342244;
-  --color-base-30: #423053;
-  --color-base-35: #4e3b61;
-  --color-base-40: #4e3866;
-  --color-base-50: #756385;
-  --color-base-60: #756385;
-  --color-base-70: #aea2b9;
+  --color-base-00: #211021;
+  --color-base-05: #271327;
+  --color-base-10: #29152A;
+  --color-base-20: #2E182E;
+  --color-base-25: #3A2139;
+  --color-base-30: #492F48;
+  --color-base-35: #553a55;
+  --color-base-40: #563758;
+  --color-base-50: #7C627A;
+  --color-base-60: #7C627A;
+  --color-base-70: #b3a1b1;
   --color-base-100: #f1eadb;
 
-  --mono-rgb-0: 24, 12, 34;
+  --mono-rgb-0: 28, 12, 28;
   --mono-rgb-100: 241, 234, 219;
 
   --color-accent: #f08eb4;
@@ -257,35 +257,35 @@
   --color-accent-2: #e07da4;
 
   /* Surfaces */
-  --background-primary: #1d1028;
-  --background-primary-alt: #241632;
-  --background-secondary: #291937;
-  --background-secondary-alt: #180c22;
-  --background-modifier-hover: #342244;
-  --background-modifier-active-hover: #4e3866;
-  --background-modifier-border: #423053;
-  --background-modifier-border-hover: #4e3b61;
-  --background-modifier-border-focus: #756385;
-  --background-modifier-form-field: #180c22;
+  --background-primary: #211021;
+  --background-primary-alt: #29152A;
+  --background-secondary: #2E182E;
+  --background-secondary-alt: #1c0c1c;
+  --background-modifier-hover: #3A2139;
+  --background-modifier-active-hover: #563758;
+  --background-modifier-border: #492F48;
+  --background-modifier-border-hover: #553a55;
+  --background-modifier-border-focus: #7C627A;
+  --background-modifier-form-field: #1c0c1c;
   --background-modifier-success-rgb: 142, 195, 159;
   --background-modifier-success: #8ec39f;
   --background-modifier-error-rgb: 232, 128, 100;
-  --background-modifier-error: #402332;
-  --background-modifier-error-hover: #502c37;
-  --background-modifier-message: #180c22e6;
+  --background-modifier-error: #43232C;
+  --background-modifier-error-hover: #532c32;
+  --background-modifier-message: #1c0c1ce6;
 
   /* Text */
   --text-normal: #f1eadb;
-  --text-muted: #aea2b9;
-  --text-faint: #756385;
-  --text-on-accent: #180c22;
+  --text-muted: #b3a1b1;
+  --text-faint: #7C627A;
+  --text-on-accent: #1c0c1c;
   --text-on-accent-inverted: #f1eadb;
   --text-success: #8ec39f;
   --text-warning: #e5be77;
   --text-error: #e88064;
   --text-accent: #f08eb4;
   --text-accent-hover: #f4a1c0;
-  --text-selection: #4e3866;
+  --text-selection: #563758;
   --text-highlight-bg: rgba(229, 190, 119, 0.32);
   --text-highlight-bg-active: rgba(229, 190, 119, 0.5);
   --flashing-background: rgba(229, 190, 119, 0.28);
@@ -293,35 +293,35 @@
   --caret-color: #f08eb4;
 
   /* Chrome */
-  --interactive-normal: #291937;
-  --interactive-hover: #342244;
+  --interactive-normal: #2E182E;
+  --interactive-hover: #3A2139;
   --interactive-accent: #f08eb4;
   --interactive-accent-hover: #f4a1c0;
-  --divider-color: #423053;
+  --divider-color: #492F48;
   --divider-color-hover: #f08eb4;
-  --icon-color: #aea2b9;
+  --icon-color: #b3a1b1;
   --icon-color-hover: #f1eadb;
   --icon-color-active: #f08eb4;
   --icon-color-focused: #f1eadb;
-  --titlebar-background: #291937;
-  --titlebar-background-focused: #291937;
-  --titlebar-border-color: #423053;
-  --titlebar-text-color: #aea2b9;
+  --titlebar-background: #2E182E;
+  --titlebar-background-focused: #2E182E;
+  --titlebar-border-color: #492F48;
+  --titlebar-text-color: #b3a1b1;
   --titlebar-text-color-focused: #f1eadb;
-  --ribbon-background: #180c22;
-  --ribbon-background-collapsed: #180c22;
-  --status-bar-background: #291937;
-  --status-bar-border-color: #423053;
-  --status-bar-text-color: #aea2b9;
-  --modal-border-color: #423053;
-  --prompt-border-color: #423053;
+  --ribbon-background: #1c0c1c;
+  --ribbon-background-collapsed: #1c0c1c;
+  --status-bar-background: #2E182E;
+  --status-bar-border-color: #492F48;
+  --status-bar-text-color: #b3a1b1;
+  --modal-border-color: #492F48;
+  --prompt-border-color: #492F48;
   --scrollbar-bg: transparent;
-  --scrollbar-thumb-bg: rgba(174, 162, 185, 0.22);
-  --scrollbar-active-thumb-bg: rgba(174, 162, 185, 0.45);
+  --scrollbar-thumb-bg: rgba(179, 161, 177, 0.22);
+  --scrollbar-active-thumb-bg: rgba(179, 161, 177, 0.45);
   --nav-item-color-active: #f1eadb;
-  --nav-item-background-active: #4e3866;
-  --indentation-guide-color: rgba(174, 162, 185, 0.14);
-  --indentation-guide-color-active: rgba(174, 162, 185, 0.32);
+  --nav-item-background-active: #563758;
+  --indentation-guide-color: rgba(179, 161, 177, 0.14);
+  --indentation-guide-color-active: rgba(179, 161, 177, 0.32);
 
   /* Markdown */
   --h1-color: #f08eb4;
@@ -329,63 +329,63 @@
   --h3-color: #98b9eb;
   --h4-color: #84c9c8;
   --h5-color: #bfe3c8;
-  --h6-color: #aea2b9;
+  --h6-color: #b3a1b1;
   --inline-title-color: #f1eadb;
   --link-color: #f08eb4;
   --link-color-hover: #fabdd2;
   --link-external-color: #84c9c8;
   --link-external-color-hover: #b5e3e2;
-  --link-unresolved-color: #756385;
+  --link-unresolved-color: #7C627A;
   --link-unresolved-opacity: 0.7;
   --blockquote-border-color: #f08eb4;
-  --blockquote-color: #aea2b9;
-  --hr-color: #423053;
+  --blockquote-color: #b3a1b1;
+  --hr-color: #492F48;
   --tag-color: #b5e3e2;
   --tag-color-hover: #d0eeed;
   --tag-background: rgba(132, 201, 200, 0.14);
   --tag-background-hover: rgba(132, 201, 200, 0.24);
-  --list-marker-color: #756385;
+  --list-marker-color: #7C627A;
   --checkbox-color: #8ec39f;
   --checkbox-color-hover: #a3d1b1;
-  --checkbox-border-color: #756385;
-  --checkbox-border-color-hover: #aea2b9;
-  --checkbox-marker-color: #180c22;
-  --checklist-done-color: #756385;
-  --embed-border-left: 2px solid #423053;
-  --metadata-label-text-color: #aea2b9;
+  --checkbox-border-color: #7C627A;
+  --checkbox-border-color-hover: #b3a1b1;
+  --checkbox-marker-color: #1c0c1c;
+  --checklist-done-color: #7C627A;
+  --embed-border-left: 2px solid #492F48;
+  --metadata-label-text-color: #b3a1b1;
   --metadata-input-text-color: #f1eadb;
-  --metadata-divider-color: #423053;
-  --collapse-icon-color: #756385;
+  --metadata-divider-color: #492F48;
+  --collapse-icon-color: #7C627A;
 
   /* Tables */
-  --table-header-background: #291937;
-  --table-header-background-hover: #342244;
-  --table-row-background-hover: #241632;
-  --table-row-alt-background: #22142f;
-  --table-column-alt-background: #22142f;
-  --table-border-color: #423053;
+  --table-header-background: #2E182E;
+  --table-header-background-hover: #3A2139;
+  --table-row-background-hover: #29152A;
+  --table-row-alt-background: #271327;
+  --table-column-alt-background: #271327;
+  --table-border-color: #492F48;
 
   /* Code */
-  --code-background: #180c22;
+  --code-background: #1c0c1c;
   --code-normal: #f1eadb;
-  --code-comment: #9384a2;
+  --code-comment: #998398;
   --code-function: #98b9eb;
   --code-important: #e88064;
   --code-keyword: #e694bb;
   --code-operator: #d5c9d4;
   --code-property: #f2d9a6;
-  --code-punctuation: #aea2b9;
+  --code-punctuation: #b3a1b1;
   --code-string: #84c9c8;
   --code-tag: #bfe3c8;
   --code-value: #e5be77;
 
   /* Graph */
-  --graph-line: rgba(174, 162, 185, 0.2);
-  --graph-node: #aea2b9;
+  --graph-line: rgba(179, 161, 177, 0.2);
+  --graph-node: #b3a1b1;
   --graph-node-focused: #f08eb4;
   --graph-node-tag: #84c9c8;
   --graph-node-attachment: #e694bb;
-  --graph-node-unresolved: #756385;
+  --graph-node-unresolved: #7C627A;
 
   /* Canvas */
   --canvas-color-1: 232, 128, 100;
@@ -394,12 +394,12 @@
   --canvas-color-4: 142, 195, 159;
   --canvas-color-5: 132, 201, 200;
   --canvas-color-6: 230, 148, 187;
-  --canvas-dot-pattern: #352642;
+  --canvas-dot-pattern: #3A2539;
 
   /* Controls */
-  --slider-track-background: #423053;
-  --slider-thumb-border-color: #756385;
-  --toggle-border-color: #423053;
+  --slider-track-background: #492F48;
+  --slider-thumb-border-color: #7C627A;
+  --toggle-border-color: #492F48;
   --toggle-thumb-color: #f1eadb;
 }
 

@@ -2,11 +2,11 @@ name: Sabino Night
 details: darker
 accent: '#F08EB4'
 cursor: '#F08EB4'
-background: '#180C22'
+background: '#1C0C1C'
 foreground: '#F1EADB'
 terminal_colors:
   normal:
-    black: '#291937'
+    black: '#2E182E'
     red: '#E88064'
     green: '#8EC39F'
     yellow: '#E5BE77'
@@ -15,7 +15,7 @@ terminal_colors:
     cyan: '#84C9C8'
     white: '#E6DFD6'
   bright:
-    black: '#756385'
+    black: '#7C627A'
     red: '#F4B8A4'
     green: '#BFE3C8'
     yellow: '#F2D9A6'
