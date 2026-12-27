@@ -25,6 +25,9 @@ Sabino's first palette change. Theme names are the same, so your setting carries
   background. On plum, success, warnings and errors all stand apart from the ground.
 - **Gold had two jobs as well.** At night it was both the accent and the warning. Now gold
   only means look at this.
+- **Plum, because dark purple usually leans blue.** Most purple-heavy themes do, and an
+  early draft of 2.0 did too. It looked cold next to Day. Plum leans red instead, toward
+  Day's prickly pear, so the two modes look like the same place at different hours.
 - **It looks more like the desert it's named for:** prickly pear, canyon shade at dusk and
   turquoise, rather than the usual terracotta on cream.
 
