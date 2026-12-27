@@ -19,8 +19,8 @@
     "--accent-foreground": "#0F1612",
     "--border": "#DFDACD",
     "--input": "#DFDACD",
-    "--ring": "#B58235",
-    "--chart-1": "#B85A3E",
+    "--ring": "#8E2152",
+    "--chart-1": "#8E2152",
     "--chart-2": "#2F4A3A",
     "--chart-3": "#B58235",
     "--chart-4": "#2F4459",
@@ -39,28 +39,28 @@
     "--tab-bar": "#F7F4EC",
     "--tab-active": "#FBF6EC",
     "--tab-active-foreground": "#0F1612",
-    "--tab-active-indicator": "#B85A3E",
+    "--tab-active-indicator": "#8E2152",
     "--tab-inactive": "#F7F4EC",
     "--tab-inactive-foreground": "#5C645E",
     "--split-divider": "#DFDACD",
-    "--split-divider-hover": "#B58235",
+    "--split-divider-hover": "#8E2152",
     "--chat-user-message": "#F0EDE4",
     "--chat-code-block": "#F4EFE2",
     "--chat-inline-code": "#F0EDE4",
-    "--chat-inline-code-foreground": "#2F5A54",
+    "--chat-inline-code-foreground": "#02646D",
     "--chat-muted-foreground": "#5C645E",
     "--chat-selection": "#F0DFBF",
     "--chat-selection-foreground": "#0F1612",
-    "--text-link": "#A8492C",
+    "--text-link": "#8E2152",
     "--editor-selection": "#B5823547",
     "--diff-added": "#2F4A3A",
     "--diff-removed": "#A8492C",
     "--git-decoration-added": "#2F4A3A",
-    "--git-decoration-modified": "#8F6320",
+    "--git-decoration-modified": "#8C601F",
     "--git-decoration-deleted": "#A8492C",
     "--git-decoration-renamed": "#2F4459",
     "--git-decoration-untracked": "#2F4A3A",
-    "--git-decoration-copied": "#2F5A54",
+    "--git-decoration-copied": "#02646D",
     "--git-decoration-ignored": "#868D86"
   },
   "tokenColors": [
@@ -81,7 +81,7 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "#2F5A54"
+        "foreground": "#02646D"
       }
     },
     {
@@ -99,7 +99,7 @@
         "constant.language.numeric"
       ],
       "settings": {
-        "foreground": "#8F6320"
+        "foreground": "#8C601F"
       }
     },
     {
@@ -171,7 +171,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#2F5A54"
+        "foreground": "#02646D"
       }
     },
     {
@@ -192,7 +192,7 @@
         "support.variable.property"
       ],
       "settings": {
-        "foreground": "#8F6320"
+        "foreground": "#8C601F"
       }
     },
     {
@@ -220,7 +220,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#8F6320"
+        "foreground": "#8C601F"
       }
     },
     {
@@ -273,7 +273,7 @@
         "markup.raw"
       ],
       "settings": {
-        "foreground": "#2F5A54"
+        "foreground": "#02646D"
       }
     },
     {
@@ -282,7 +282,7 @@
         "string.other.link"
       ],
       "settings": {
-        "foreground": "#B85A3E"
+        "foreground": "#8E2152"
       }
     },
     {
@@ -315,7 +315,7 @@
         "markup.changed"
       ],
       "settings": {
-        "foreground": "#8F6320"
+        "foreground": "#8C601F"
       }
     },
     {
@@ -332,7 +332,7 @@
         "invalid.deprecated"
       ],
       "settings": {
-        "foreground": "#8F6320",
+        "foreground": "#8C601F",
         "fontStyle": "italic"
       }
     },

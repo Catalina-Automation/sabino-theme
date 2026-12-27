@@ -2,30 +2,30 @@
   "name": "Sabino Night",
   "author": "Catalina Automation",
   "variables": {
-    "bg": "#182620",
+    "bg": "#1D1028",
     "fg": "#F1EADB",
-    "dim": "#94A398",
-    "faint": "#5F7367",
-    "border": "#2B4034",
-    "panel": "#1F3328",
-    "cursor": "#D4A24C",
-    "selection": "#384B3F",
-    "accent": "#D4A24C",
-    "black": "#1F3328",
-    "red": "#D88068",
-    "green": "#6B8772",
-    "yellow": "#D4A24C",
-    "blue": "#93AAC0",
-    "magenta": "#C08F9B",
-    "cyan": "#7FAFA6",
-    "white": "#DCE3DA",
-    "bright-black": "#436155",
-    "bright-red": "#ECB6A2",
-    "bright-green": "#B6C4B8",
-    "bright-yellow": "#E8C988",
-    "bright-blue": "#C0CFDD",
-    "bright-magenta": "#DCB4BC",
-    "bright-cyan": "#A9CCC4",
+    "dim": "#AEA2B9",
+    "faint": "#756385",
+    "border": "#423053",
+    "panel": "#291937",
+    "cursor": "#F08EB4",
+    "selection": "#4E3866",
+    "accent": "#F08EB4",
+    "black": "#291937",
+    "red": "#E88064",
+    "green": "#8EC39F",
+    "yellow": "#E5BE77",
+    "blue": "#98B9EB",
+    "magenta": "#E694BB",
+    "cyan": "#84C9C8",
+    "white": "#E6DFD6",
+    "bright-black": "#756385",
+    "bright-red": "#F4B8A4",
+    "bright-green": "#BFE3C8",
+    "bright-yellow": "#F2D9A6",
+    "bright-blue": "#C6D8F6",
+    "bright-magenta": "#F5C4DA",
+    "bright-cyan": "#B5E3E2",
     "bright-white": "#FBF6EC"
   },
   "globals": {
@@ -33,93 +33,93 @@
     "foreground": "var(fg)",
     "caret": "var(cursor)",
     "block_caret": "var(cursor)",
-    "line_highlight": "#1E2E26",
+    "line_highlight": "#241632",
     "selection": "var(selection)",
-    "selection_border": "#2B4034",
-    "inactive_selection": "#28372E",
-    "misspelling": "#D88068",
+    "selection_border": "#423053",
+    "inactive_selection": "#362647",
+    "misspelling": "#E88064",
     "accent": "var(accent)",
-    "gutter": "#1F3328",
+    "gutter": "#291937",
     "gutter_foreground": "var(faint)",
     "gutter_foreground_highlight": "var(fg)",
-    "guide": "#26362D",
-    "active_guide": "#2B4034",
-    "stack_guide": "#26362D",
-    "highlight": "#4A5A3C",
-    "find_highlight": "#4A5A3C",
+    "guide": "#352642",
+    "active_guide": "#423053",
+    "stack_guide": "#352642",
+    "highlight": "#614B43",
+    "find_highlight": "#614B43",
     "find_highlight_foreground": "#F1EADB",
-    "shadow": "#14201666",
-    "line_diff_added": "#6B8772",
-    "line_diff_modified": "#D4A24C",
-    "line_diff_deleted": "#D88068",
-    "popup_css": "html { background-color: #1F3328; color: #F1EADB; } a { color: #D4A24C; }"
+    "shadow": "#0C051266",
+    "line_diff_added": "#8EC39F",
+    "line_diff_modified": "#E5BE77",
+    "line_diff_deleted": "#E88064",
+    "popup_css": "html { background-color: #291937; color: #F1EADB; } a { color: #F08EB4; }"
   },
   "rules": [
     {
       "name": "Comment",
       "scope": "comment, punctuation.definition.comment",
-      "foreground": "#7E8D82",
+      "foreground": "#9384A2",
       "font_style": "italic"
     },
     {
       "name": "String",
       "scope": "string",
-      "foreground": "#7FAFA6"
+      "foreground": "#84C9C8"
     },
     {
       "name": "Escape sequence",
       "scope": "constant.character.escape, string.regexp",
-      "foreground": "#D88068"
+      "foreground": "#E88064"
     },
     {
       "name": "Number",
       "scope": "constant.numeric",
-      "foreground": "#D4A24C"
+      "foreground": "#E5BE77"
     },
     {
       "name": "Built-in constant",
       "scope": "constant.language",
-      "foreground": "#C08F9B"
+      "foreground": "#E694BB"
     },
     {
       "name": "User constant",
       "scope": "constant.other, support.constant",
-      "foreground": "#D88068"
+      "foreground": "#E88064"
     },
     {
       "name": "Keyword",
       "scope": "keyword, storage, storage.type, storage.modifier",
-      "foreground": "#C08F9B"
+      "foreground": "#E694BB"
     },
     {
       "name": "Operator",
       "scope": "keyword.operator",
-      "foreground": "#C3CBBE"
+      "foreground": "#D5C9D4"
     },
     {
       "name": "Punctuation",
       "scope": "punctuation, punctuation.separator, punctuation.terminator, punctuation.section",
-      "foreground": "#94A398"
+      "foreground": "#AEA2B9"
     },
     {
       "name": "Function name",
       "scope": "entity.name.function, support.function, variable.function",
-      "foreground": "#93AAC0"
+      "foreground": "#98B9EB"
     },
     {
       "name": "Function parameter",
       "scope": "variable.parameter",
-      "foreground": "#E8C988"
+      "foreground": "#F2D9A6"
     },
     {
       "name": "Class / type name",
       "scope": "entity.name.class, entity.name.struct, entity.name.type, support.type, support.class",
-      "foreground": "#A9CCC4"
+      "foreground": "#B5E3E2"
     },
     {
       "name": "Inherited class",
       "scope": "entity.other.inherited-class",
-      "foreground": "#A9CCC4",
+      "foreground": "#B5E3E2",
       "font_style": "italic"
     },
     {
@@ -130,38 +130,38 @@
     {
       "name": "Member / property",
       "scope": "variable.other.member, meta.object-literal.key, support.variable.property",
-      "foreground": "#E8C988"
+      "foreground": "#F2D9A6"
     },
     {
       "name": "Language variable",
       "scope": "variable.language",
-      "foreground": "#C08F9B",
+      "foreground": "#E694BB",
       "font_style": "italic"
     },
     {
       "name": "Tag name",
       "scope": "entity.name.tag",
-      "foreground": "#B6C4B8"
+      "foreground": "#BFE3C8"
     },
     {
       "name": "Tag attribute",
       "scope": "entity.other.attribute-name",
-      "foreground": "#E8C988"
+      "foreground": "#F2D9A6"
     },
     {
       "name": "CSS property",
       "scope": "support.type.property-name",
-      "foreground": "#93AAC0"
+      "foreground": "#98B9EB"
     },
     {
       "name": "CSS class / id selector",
       "scope": "entity.other.attribute-name.class.css, entity.other.attribute-name.id.css",
-      "foreground": "#D88068"
+      "foreground": "#E88064"
     },
     {
       "name": "Markdown heading",
       "scope": "markup.heading, entity.name.section",
-      "foreground": "#93AAC0",
+      "foreground": "#98B9EB",
       "font_style": "bold"
     },
     {
@@ -177,61 +177,61 @@
     {
       "name": "Markdown raw",
       "scope": "markup.raw",
-      "foreground": "#7FAFA6"
+      "foreground": "#84C9C8"
     },
     {
       "name": "Markdown link",
       "scope": "markup.underline.link, string.other.link",
-      "foreground": "#D4A24C"
+      "foreground": "#F08EB4"
     },
     {
       "name": "Markdown quote",
       "scope": "markup.quote",
-      "foreground": "#7E8D82",
+      "foreground": "#9384A2",
       "font_style": "italic"
     },
     {
       "name": "Diff inserted",
       "scope": "markup.inserted",
-      "foreground": "#6B8772",
-      "background": "#22332A"
+      "foreground": "#8EC39F",
+      "background": "#302E3C"
     },
     {
       "name": "Diff deleted",
       "scope": "markup.deleted",
-      "foreground": "#D88068",
-      "background": "#33241F"
+      "foreground": "#E88064",
+      "background": "#402332"
     },
     {
       "name": "Diff changed",
       "scope": "markup.changed",
-      "foreground": "#D4A24C"
+      "foreground": "#E5BE77"
     },
     {
       "name": "Diff header",
       "scope": "meta.diff.header, meta.diff.range",
-      "foreground": "#7E8D82"
+      "foreground": "#9384A2"
     },
     {
       "name": "Invalid",
       "scope": "invalid",
-      "foreground": "#D88068"
+      "foreground": "#E88064"
     },
     {
       "name": "Invalid deprecated",
       "scope": "invalid.deprecated",
-      "foreground": "#D4A24C",
+      "foreground": "#E5BE77",
       "font_style": "italic"
     },
     {
       "name": "Find in files filename",
       "scope": "entity.name.filename.find-in-files",
-      "foreground": "#93AAC0"
+      "foreground": "#98B9EB"
     },
     {
       "name": "Find in files line number",
       "scope": "constant.numeric.line-number.find-in-files",
-      "foreground": "#5F7367"
+      "foreground": "#756385"
     }
   ]
 }
