@@ -1,6 +1,6 @@
 # Sabino Theme for VS Code
 
-A quiet Sonoran color scheme for terminals and text UI, by
+A Sonoran color scheme for terminals and text UI, by
 [Catalina Automation](https://usecatalina.ai). Two variants:
 
 - **Sabino Day** on canyon sand (`#FBF6EC`)

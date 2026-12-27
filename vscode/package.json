@@ -1,7 +1,7 @@
 {
   "name": "sabino-theme",
   "displayName": "Sabino Theme",
-  "description": "A quiet Sonoran color scheme for terminals and text UI. Light and dark.",
+  "description": "A Sonoran color scheme for terminals and text UI. Light and dark.",
   "version": "2.0.0",
   "publisher": "catalina-automation",
   "license": "GPL-3.0-or-later",
