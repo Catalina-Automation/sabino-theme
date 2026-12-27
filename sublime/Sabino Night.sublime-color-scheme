@@ -2,16 +2,16 @@
   "name": "Sabino Night",
   "author": "Catalina Automation",
   "variables": {
-    "bg": "#1D1028",
+    "bg": "#211021",
     "fg": "#F1EADB",
-    "dim": "#AEA2B9",
-    "faint": "#756385",
-    "border": "#423053",
-    "panel": "#291937",
+    "dim": "#B3A1B1",
+    "faint": "#7C627A",
+    "border": "#492F48",
+    "panel": "#2E182E",
     "cursor": "#F08EB4",
-    "selection": "#4E3866",
+    "selection": "#563758",
     "accent": "#F08EB4",
-    "black": "#291937",
+    "black": "#2E182E",
     "red": "#E88064",
     "green": "#8EC39F",
     "yellow": "#E5BE77",
@@ -19,7 +19,7 @@
     "magenta": "#E694BB",
     "cyan": "#84C9C8",
     "white": "#E6DFD6",
-    "bright-black": "#756385",
+    "bright-black": "#7C627A",
     "bright-red": "#F4B8A4",
     "bright-green": "#BFE3C8",
     "bright-yellow": "#F2D9A6",
@@ -33,32 +33,32 @@
     "foreground": "var(fg)",
     "caret": "var(cursor)",
     "block_caret": "var(cursor)",
-    "line_highlight": "#241632",
+    "line_highlight": "#29152A",
     "selection": "var(selection)",
-    "selection_border": "#423053",
-    "inactive_selection": "#362647",
+    "selection_border": "#492F48",
+    "inactive_selection": "#3C253D",
     "misspelling": "#E88064",
     "accent": "var(accent)",
-    "gutter": "#291937",
+    "gutter": "#2E182E",
     "gutter_foreground": "var(faint)",
     "gutter_foreground_highlight": "var(fg)",
-    "guide": "#352642",
-    "active_guide": "#423053",
-    "stack_guide": "#352642",
-    "highlight": "#614B43",
-    "find_highlight": "#614B43",
+    "guide": "#3A2539",
+    "active_guide": "#492F48",
+    "stack_guide": "#3A2539",
+    "highlight": "#644B3E",
+    "find_highlight": "#644B3E",
     "find_highlight_foreground": "#F1EADB",
-    "shadow": "#0C051266",
+    "shadow": "#0E050E66",
     "line_diff_added": "#8EC39F",
     "line_diff_modified": "#E5BE77",
     "line_diff_deleted": "#E88064",
-    "popup_css": "html { background-color: #291937; color: #F1EADB; } a { color: #F08EB4; }"
+    "popup_css": "html { background-color: #2E182E; color: #F1EADB; } a { color: #F08EB4; }"
   },
   "rules": [
     {
       "name": "Comment",
       "scope": "comment, punctuation.definition.comment",
-      "foreground": "#9384A2",
+      "foreground": "#998398",
       "font_style": "italic"
     },
     {
@@ -99,7 +99,7 @@
     {
       "name": "Punctuation",
       "scope": "punctuation, punctuation.separator, punctuation.terminator, punctuation.section",
-      "foreground": "#AEA2B9"
+      "foreground": "#B3A1B1"
     },
     {
       "name": "Function name",
@@ -187,20 +187,20 @@
     {
       "name": "Markdown quote",
       "scope": "markup.quote",
-      "foreground": "#9384A2",
+      "foreground": "#998398",
       "font_style": "italic"
     },
     {
       "name": "Diff inserted",
       "scope": "markup.inserted",
       "foreground": "#8EC39F",
-      "background": "#302E3C"
+      "background": "#342E36"
     },
     {
       "name": "Diff deleted",
       "scope": "markup.deleted",
       "foreground": "#E88064",
-      "background": "#402332"
+      "background": "#43232C"
     },
     {
       "name": "Diff changed",
@@ -210,7 +210,7 @@
     {
       "name": "Diff header",
       "scope": "meta.diff.header, meta.diff.range",
-      "foreground": "#9384A2"
+      "foreground": "#998398"
     },
     {
       "name": "Invalid",
@@ -231,7 +231,7 @@
     {
       "name": "Find in files line number",
       "scope": "constant.numeric.line-number.find-in-files",
-      "foreground": "#756385"
+      "foreground": "#7C627A"
     }
   ]
 }
