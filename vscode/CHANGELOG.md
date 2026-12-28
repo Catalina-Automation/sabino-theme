@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0
+
+Sabino Night gets a softer accent. Sabino Day is unchanged.
+
+- **Cactus bloom is a dusty rose.** The cursor, links, active tab and badges go from a
+  bright pink, `#F08EB4`, to `#D99CAC`.
+- Syntax and terminal colors are the same as in 2.0.
+
 ## 2.0.0
 
 Sabino's first palette change. Theme names are the same, so your setting carries over.

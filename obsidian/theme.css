@@ -7,8 +7,8 @@
 
      background   #FBF6EC / #1C0C1C
      foreground   #0F1612 / #F1EADB
-     accent       #8E2152 / #F08EB4
-     cursor       #8E2152 / #F08EB4
+     accent       #8E2152 / #D99CAC
+     cursor       #8E2152 / #D99CAC
 
    Green means it worked, terracotta means it stopped, gold means look at
    this. Prickly pear (cactus bloom at night) is the accent: links, the
@@ -252,9 +252,9 @@
   --mono-rgb-0: 28, 12, 28;
   --mono-rgb-100: 241, 234, 219;
 
-  --color-accent: #f08eb4;
-  --color-accent-1: #f4a1c0;
-  --color-accent-2: #e07da4;
+  --color-accent: #d99cac;
+  --color-accent-1: #e2b1be;
+  --color-accent-2: #c98899;
 
   /* Surfaces */
   --background-primary: #211021;
@@ -283,25 +283,25 @@
   --text-success: #8ec39f;
   --text-warning: #e5be77;
   --text-error: #e88064;
-  --text-accent: #f08eb4;
-  --text-accent-hover: #f4a1c0;
+  --text-accent: #d99cac;
+  --text-accent-hover: #e2b1be;
   --text-selection: #563758;
   --text-highlight-bg: rgba(229, 190, 119, 0.32);
   --text-highlight-bg-active: rgba(229, 190, 119, 0.5);
   --flashing-background: rgba(229, 190, 119, 0.28);
   --highlight-mix-blend-mode: lighten;
-  --caret-color: #f08eb4;
+  --caret-color: #d99cac;
 
   /* Chrome */
   --interactive-normal: #2E182E;
   --interactive-hover: #3A2139;
-  --interactive-accent: #f08eb4;
-  --interactive-accent-hover: #f4a1c0;
+  --interactive-accent: #d99cac;
+  --interactive-accent-hover: #e2b1be;
   --divider-color: #492F48;
-  --divider-color-hover: #f08eb4;
+  --divider-color-hover: #d99cac;
   --icon-color: #b3a1b1;
   --icon-color-hover: #f1eadb;
-  --icon-color-active: #f08eb4;
+  --icon-color-active: #d99cac;
   --icon-color-focused: #f1eadb;
   --titlebar-background: #2E182E;
   --titlebar-background-focused: #2E182E;
@@ -324,20 +324,20 @@
   --indentation-guide-color-active: rgba(179, 161, 177, 0.32);
 
   /* Markdown */
-  --h1-color: #f08eb4;
-  --h2-color: #e5be77;
+  --h1-color: #d99cac;
+  --h2-color: #efae7c;
   --h3-color: #98b9eb;
   --h4-color: #84c9c8;
   --h5-color: #bfe3c8;
   --h6-color: #b3a1b1;
   --inline-title-color: #f1eadb;
-  --link-color: #f08eb4;
-  --link-color-hover: #fabdd2;
+  --link-color: #d99cac;
+  --link-color-hover: #edcbd4;
   --link-external-color: #84c9c8;
   --link-external-color-hover: #b5e3e2;
   --link-unresolved-color: #7C627A;
   --link-unresolved-opacity: 0.7;
-  --blockquote-border-color: #f08eb4;
+  --blockquote-border-color: #d99cac;
   --blockquote-color: #b3a1b1;
   --hr-color: #492F48;
   --tag-color: #b5e3e2;
@@ -382,7 +382,7 @@
   /* Graph */
   --graph-line: rgba(179, 161, 177, 0.2);
   --graph-node: #b3a1b1;
-  --graph-node-focused: #f08eb4;
+  --graph-node-focused: #d99cac;
   --graph-node-tag: #84c9c8;
   --graph-node-attachment: #e694bb;
   --graph-node-unresolved: #7C627A;
