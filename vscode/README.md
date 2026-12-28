@@ -4,7 +4,7 @@ A Sonoran color scheme for terminals and text UI, by
 [Catalina Automation](https://usecatalina.ai). Two variants:
 
 - **Sabino Day** on canyon sand (`#FBF6EC`)
-- **Sabino Night** on canyon plum (`#1C0C1C`)
+- **Sabino Night** on canyon twilight (`#1C0C1C`)
 
 Both use the same sixteen ANSI slots, so a shell, an editor, and a log tail read
 the same way in either light.
