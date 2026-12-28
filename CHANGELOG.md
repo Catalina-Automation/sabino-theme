@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1
+
+The Raycast themes list Catalina Automation as the author, like every other format.
+Colors haven't changed, so there's no need to update.
+
 ## 2.1.0
 
 Sabino Night gets a softer accent, and Sabino Day gets a truer turquoise.

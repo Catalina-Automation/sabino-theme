@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1
+
+No changes to the VS Code themes. The version matches the rest of Sabino.
+
 ## 2.1.0
 
 Sabino Night gets a softer accent, and Sabino Day gets a truer turquoise.

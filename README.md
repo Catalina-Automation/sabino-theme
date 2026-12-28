@@ -33,11 +33,11 @@ Windows: `%APPDATA%\warp\Warp\data\themes`. Linux: `~/.local/share/warp-terminal
 Download the packaged extension from [usecatalina.ai/sabino](https://usecatalina.ai/sabino)
 and install it:
 
-    code --install-extension sabino-theme-2.1.0.vsix
+    code --install-extension sabino-theme-2.1.1.vsix
 
 Or install this folder as a local extension:
 
-    cp -r vscode ~/.vscode/extensions/catalina-automation.sabino-theme-2.1.0
+    cp -r vscode ~/.vscode/extensions/catalina-automation.sabino-theme-2.1.1
 
 Reload the window, then Preferences › Color Theme › Sabino Day / Sabino Night.
 To build the `.vsix` yourself, run `npx @vscode/vsce package` inside `vscode/`.
@@ -94,8 +94,8 @@ to Settings › Profiles. Select one there and press Default to keep it.
 
 ## Raycast
 
-One click, [Sabino Day](https://themes.ray.so/?version=1&name=Sabino+Day&author=Colton+Marshall&authorUsername=cdmarshall&colors=%23fbf6ec%2C%23fbf6ec%2C%230f1612%2C%238e2152%2C%238e2152%2C%23a8492c%2C%239b5626%2C%238c601f%2C%232f4a3a%2C%232f4459%2C%23756b81%2C%237c4e5e&appearance=light&addToRaycast=)
-or [Sabino Night](https://themes.ray.so/?version=1&name=Sabino+Night&author=Colton+Marshall&authorUsername=cdmarshall&colors=%231c0c1c%2C%231c0c1c%2C%23f1eadb%2C%23d99cac%2C%23d99cac%2C%23e88064%2C%23eda36c%2C%23e5be77%2C%238ec39f%2C%2398b9eb%2C%23c4a8ec%2C%23e694bb&appearance=dark&addToRaycast=).
+One click, [Sabino Day](https://themes.ray.so/?version=1&name=Sabino+Day&author=Catalina+Automation&authorUsername=catalina-automation&colors=%23fbf6ec%2C%23fbf6ec%2C%230f1612%2C%238e2152%2C%238e2152%2C%23a8492c%2C%239b5626%2C%238c601f%2C%232f4a3a%2C%232f4459%2C%23756b81%2C%237c4e5e&appearance=light&addToRaycast=)
+or [Sabino Night](https://themes.ray.so/?version=1&name=Sabino+Night&author=Catalina+Automation&authorUsername=catalina-automation&colors=%231c0c1c%2C%231c0c1c%2C%23f1eadb%2C%23d99cac%2C%23d99cac%2C%23e88064%2C%23eda36c%2C%23e5be77%2C%238ec39f%2C%2398b9eb%2C%23c4a8ec%2C%23e694bb&appearance=dark&addToRaycast=).
 Each opens Theme Explorer; press Add to Raycast. Custom themes need Raycast Pro.
 
 The same two themes are in `raycast/` as JSON, which is what Raycast's right-click
