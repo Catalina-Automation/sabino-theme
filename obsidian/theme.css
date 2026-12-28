@@ -27,7 +27,7 @@
   --color-orange: #9b5626;
   --color-yellow: #8c601f;
   --color-green: #2f4a3a;
-  --color-cyan: #02646d;
+  --color-cyan: #107c80;
   --color-blue: #2f4459;
   --color-purple: #7c4e5e;
   --color-pink: #9c6b7a;
@@ -36,7 +36,7 @@
   --color-orange-rgb: 155, 86, 38;
   --color-yellow-rgb: 140, 96, 31;
   --color-green-rgb: 47, 74, 58;
-  --color-cyan-rgb: 2, 100, 109;
+  --color-cyan-rgb: 16, 124, 128;
   --color-blue-rgb: 47, 68, 89;
   --color-purple-rgb: 124, 78, 94;
   --color-pink-rgb: 156, 107, 122;
@@ -133,23 +133,23 @@
   --h1-color: #8e2152;
   --h2-color: #8c601f;
   --h3-color: #2f4459;
-  --h4-color: #02646d;
+  --h4-color: #107c80;
   --h5-color: #2f4a3a;
   --h6-color: #5c645e;
   --inline-title-color: #0f1612;
   --link-color: #8e2152;
   --link-color-hover: #a52f63;
-  --link-external-color: #02646d;
-  --link-external-color-hover: #034b52;
+  --link-external-color: #107c80;
+  --link-external-color-hover: #0b6266;
   --link-unresolved-color: #a6aca6;
   --link-unresolved-opacity: 0.7;
   --blockquote-border-color: #8e2152;
   --blockquote-color: #5c645e;
   --hr-color: #e4dfd1;
-  --tag-color: #02646d;
-  --tag-color-hover: #034b52;
-  --tag-background: rgba(2, 100, 109, 0.1);
-  --tag-background-hover: rgba(2, 100, 109, 0.18);
+  --tag-color: #107c80;
+  --tag-color-hover: #0b6266;
+  --tag-background: rgba(16, 124, 128, 0.1);
+  --tag-background-hover: rgba(16, 124, 128, 0.18);
   --list-marker-color: #a6aca6;
   --checkbox-color: #2f4a3a;
   --checkbox-color-hover: #243a2d;
@@ -181,7 +181,7 @@
   --code-operator: #3d4540;
   --code-property: #8c601f;
   --code-punctuation: #5c645e;
-  --code-string: #02646d;
+  --code-string: #107c80;
   --code-tag: #2f4a3a;
   --code-value: #8c601f;
 
@@ -189,7 +189,7 @@
   --graph-line: rgba(92, 100, 94, 0.22);
   --graph-node: #5c645e;
   --graph-node-focused: #8e2152;
-  --graph-node-tag: #02646d;
+  --graph-node-tag: #2a9a98;
   --graph-node-attachment: #7c4e5e;
   --graph-node-unresolved: #a6aca6;
 
@@ -198,7 +198,7 @@
   --canvas-color-2: 155, 86, 38;
   --canvas-color-3: 140, 96, 31;
   --canvas-color-4: 47, 74, 58;
-  --canvas-color-5: 2, 100, 109;
+  --canvas-color-5: 42, 154, 152;
   --canvas-color-6: 124, 78, 94;
   --canvas-dot-pattern: #e4dfd1;
 
