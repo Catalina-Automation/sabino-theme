@@ -17,7 +17,7 @@
     "yellow": "#8C601F",
     "blue": "#2F4459",
     "magenta": "#7C4E5E",
-    "cyan": "#02646D",
+    "cyan": "#107C80",
     "white": "#CFD2CC",
     "bright-black": "#5C645E",
     "bright-red": "#B85A3E",
@@ -25,7 +25,7 @@
     "bright-yellow": "#B58235",
     "bright-blue": "#4E6A87",
     "bright-magenta": "#9C6B7A",
-    "bright-cyan": "#2A7C83",
+    "bright-cyan": "#2A9A98",
     "bright-white": "#F0F0EA"
   },
   "globals": {
@@ -64,7 +64,7 @@
     {
       "name": "String",
       "scope": "string",
-      "foreground": "#02646D"
+      "foreground": "#107C80"
     },
     {
       "name": "Escape sequence",
@@ -114,12 +114,12 @@
     {
       "name": "Class / type name",
       "scope": "entity.name.class, entity.name.struct, entity.name.type, support.type, support.class",
-      "foreground": "#02646D"
+      "foreground": "#107C80"
     },
     {
       "name": "Inherited class",
       "scope": "entity.other.inherited-class",
-      "foreground": "#02646D",
+      "foreground": "#107C80",
       "font_style": "italic"
     },
     {
@@ -177,7 +177,7 @@
     {
       "name": "Markdown raw",
       "scope": "markup.raw",
-      "foreground": "#02646D"
+      "foreground": "#107C80"
     },
     {
       "name": "Markdown link",

@@ -4,7 +4,7 @@ palette = 2=#2F4A3A
 palette = 3=#8C601F
 palette = 4=#2F4459
 palette = 5=#7C4E5E
-palette = 6=#02646D
+palette = 6=#107C80
 palette = 7=#CFD2CC
 palette = 8=#5C645E
 palette = 9=#B85A3E
@@ -12,7 +12,7 @@ palette = 10=#436155
 palette = 11=#B58235
 palette = 12=#4E6A87
 palette = 13=#9C6B7A
-palette = 14=#2A7C83
+palette = 14=#2A9A98
 palette = 15=#F0F0EA
 background = #FBF6EC
 foreground = #0F1612

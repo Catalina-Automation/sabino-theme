@@ -1,7 +1,7 @@
 name: Sabino Night
 details: darker
-accent: '#F08EB4'
-cursor: '#F08EB4'
+accent: '#D99CAC'
+cursor: '#D99CAC'
 background: '#1C0C1C'
 foreground: '#F1EADB'
 terminal_colors:

@@ -8,9 +8,9 @@
     "faint": "#7C627A",
     "border": "#492F48",
     "panel": "#2E182E",
-    "cursor": "#F08EB4",
+    "cursor": "#D99CAC",
     "selection": "#563758",
-    "accent": "#F08EB4",
+    "accent": "#D99CAC",
     "black": "#2E182E",
     "red": "#E88064",
     "green": "#8EC39F",
@@ -52,7 +52,7 @@
     "line_diff_added": "#8EC39F",
     "line_diff_modified": "#E5BE77",
     "line_diff_deleted": "#E88064",
-    "popup_css": "html { background-color: #2E182E; color: #F1EADB; } a { color: #F08EB4; }"
+    "popup_css": "html { background-color: #2E182E; color: #F1EADB; } a { color: #D99CAC; }"
   },
   "rules": [
     {
@@ -182,7 +182,7 @@
     {
       "name": "Markdown link",
       "scope": "markup.underline.link, string.other.link",
-      "foreground": "#F08EB4"
+      "foreground": "#D99CAC"
     },
     {
       "name": "Markdown quote",

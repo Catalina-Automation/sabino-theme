@@ -36,7 +36,7 @@
     "editorError.foreground": "#A8492C",
     "editorWarning.foreground": "#8C601F",
     "editorInfo.foreground": "#2F4459",
-    "editorHint.foreground": "#02646D",
+    "editorHint.foreground": "#107C80",
     "diffEditor.insertedTextBackground": "#2F4A3A24",
     "diffEditor.removedTextBackground": "#A8492C24",
     "diffEditor.border": "#DFDACD",
@@ -144,7 +144,7 @@
     "selection.background": "#F0DFBF",
     "textLink.foreground": "#8E2152",
     "textLink.activeForeground": "#8E2152",
-    "textPreformat.foreground": "#02646D",
+    "textPreformat.foreground": "#107C80",
     "textBlockQuote.background": "#F0EDE4",
     "textBlockQuote.border": "#8E2152",
     "gitDecoration.addedResourceForeground": "#2F4A3A",
@@ -165,7 +165,7 @@
     "terminal.ansiYellow": "#8C601F",
     "terminal.ansiBlue": "#2F4459",
     "terminal.ansiMagenta": "#7C4E5E",
-    "terminal.ansiCyan": "#02646D",
+    "terminal.ansiCyan": "#107C80",
     "terminal.ansiWhite": "#CFD2CC",
     "terminal.ansiBrightBlack": "#5C645E",
     "terminal.ansiBrightRed": "#B85A3E",
@@ -173,7 +173,7 @@
     "terminal.ansiBrightYellow": "#B58235",
     "terminal.ansiBrightBlue": "#4E6A87",
     "terminal.ansiBrightMagenta": "#9C6B7A",
-    "terminal.ansiBrightCyan": "#2A7C83",
+    "terminal.ansiBrightCyan": "#2A9A98",
     "terminal.ansiBrightWhite": "#F0F0EA"
   },
   "tokenColors": [
@@ -194,7 +194,7 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {
@@ -284,7 +284,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {
@@ -386,7 +386,7 @@
         "markup.raw"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {
@@ -462,13 +462,13 @@
   "semanticTokenColors": {
     "parameter": "#8C601F",
     "property": "#8C601F",
-    "class": "#02646D",
-    "interface": "#02646D",
-    "enum": "#02646D",
+    "class": "#107C80",
+    "interface": "#107C80",
+    "enum": "#107C80",
     "enumMember": "#A8492C",
     "function": "#2F4459",
     "method": "#2F4459",
-    "namespace": "#02646D",
+    "namespace": "#107C80",
     "variable.readonly": "#A8492C",
     "selfKeyword": "#7C4E5E"
   }

@@ -47,7 +47,7 @@
     "--chat-user-message": "#F0EDE4",
     "--chat-code-block": "#F4EFE2",
     "--chat-inline-code": "#F0EDE4",
-    "--chat-inline-code-foreground": "#02646D",
+    "--chat-inline-code-foreground": "#107C80",
     "--chat-muted-foreground": "#5C645E",
     "--chat-selection": "#F0DFBF",
     "--chat-selection-foreground": "#0F1612",
@@ -60,7 +60,7 @@
     "--git-decoration-deleted": "#A8492C",
     "--git-decoration-renamed": "#2F4459",
     "--git-decoration-untracked": "#2F4A3A",
-    "--git-decoration-copied": "#02646D",
+    "--git-decoration-copied": "#107C80",
     "--git-decoration-ignored": "#868D86"
   },
   "tokenColors": [
@@ -81,7 +81,7 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {
@@ -171,7 +171,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {
@@ -273,7 +273,7 @@
         "markup.raw"
       ],
       "settings": {
-        "foreground": "#02646D"
+        "foreground": "#107C80"
       }
     },
     {

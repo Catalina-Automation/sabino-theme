@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.0
+
+Sabino Night gets a softer accent, and Sabino Day gets a truer turquoise.
+
+- **Cactus bloom is a dusty rose.** The cursor, links, active tab and badges go from a
+  bright pink, `#F08EB4`, to `#D99CAC`.
+- **Second-level headings in Obsidian are canyon light**, a soft peach, `#EFAE7C`. They
+  were gold, which is also the warning color.
+- **Turquoise by day is lighter.** Cyan goes from `#02646D` to `#107C80`, so strings and types
+  look turquoise instead of dark teal. Bright cyan goes from `#2A7C83` to `#2A9A98`.
+- Every other terminal and syntax color is the same as in 2.0.
+
 ## 2.0.0
 
 Sabino's first palette change. Theme names and file names are the same, so replacing
