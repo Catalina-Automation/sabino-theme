@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0
+
+No changes to the VS Code themes. The version matches the rest of Sabino.
+
 ## 2.1.1
 
 No changes to the VS Code themes. The version matches the rest of Sabino.
