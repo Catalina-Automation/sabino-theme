@@ -4,7 +4,7 @@
   "execution": "data",
   "id": "sabino-theme",
   "name": "Sabino Theme",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "description": "A Sonoran color scheme. Sabino Day (canyon sand) and Sabino Night (canyon twilight), for the app, the code editor and the terminal.",
   "author": { "name": "Catalina Automation", "url": "https://usecatalina.ai/sabino" },
   "repository": "https://github.com/Catalina-Automation/sabino-theme",

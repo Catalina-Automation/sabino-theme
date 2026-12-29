@@ -29,7 +29,7 @@ to defaults.
 
 ## Other platforms
 
-Warp, Ghostty, iTerm2, Terminal, Sublime Text, Obsidian, Raycast and Orca versions are at
+Warp, Ghostty, iTerm2, Terminal, Sublime Text, Obsidian, Raycast, Linear and Orca versions are at
 [usecatalina.ai/sabino](https://usecatalina.ai/sabino).
 
 Licensed under GPL-3.0-or-later. "Sabino" is a trademark of Catalina Automation LLC;

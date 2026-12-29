@@ -33,11 +33,11 @@ Windows: `%APPDATA%\warp\Warp\data\themes`. Linux: `~/.local/share/warp-terminal
 Download the packaged extension from [usecatalina.ai/sabino](https://usecatalina.ai/sabino)
 and install it:
 
-    code --install-extension sabino-theme-2.1.1.vsix
+    code --install-extension sabino-theme-2.2.0.vsix
 
 Or install this folder as a local extension:
 
-    cp -r vscode ~/.vscode/extensions/catalina-automation.sabino-theme-2.1.1
+    cp -r vscode ~/.vscode/extensions/catalina-automation.sabino-theme-2.2.0
 
 Reload the window, then Preferences › Color Theme › Sabino Day / Sabino Night.
 To build the `.vsix` yourself, run `npx @vscode/vsce package` inside `vscode/`.
@@ -103,6 +103,16 @@ The same two themes are in `raycast/` as JSON, which is what Raycast's right-cli
 
 Set one per mode under Settings › General › Appearance, so Raycast moves between
 Day and Night with the system.
+
+## Linear
+
+Copy the contents of `linear/sabino-day.json` or `linear/sabino-night.json`. In
+Linear, open Settings › Preferences, choose Custom under Interface theme, then press
+Import theme under Sharing and paste.
+
+Linear takes three colors and works out the rest: the background, the accent, and a
+separate background for the sidebar. They're written as LCH, which is what Linear
+reads, and match the hex values above.
 
 ## Notes
 

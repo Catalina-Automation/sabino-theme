@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0
+
+Adds Sabino Day and Sabino Night for Linear, in `linear/`. Nothing else has changed, so
+there's no need to update the other apps.
+
 ## 2.1.1
 
 The Raycast themes list Catalina Automation as the author, like every other format.
