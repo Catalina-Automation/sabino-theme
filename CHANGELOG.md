@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+The README covers using Sabino in Grok Build, through its `terminal` theme. No theme files
+have changed, so there's nothing to update.
+
 ## 2.2.0
 
 Adds Sabino Day and Sabino Night for Linear, in `linear/`. Nothing else has changed, so
