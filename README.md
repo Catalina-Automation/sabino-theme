@@ -92,6 +92,24 @@ are listed separately, under the same names.
 Open both `.terminal` files in `terminal/`; each opens a window and adds itself
 to Settings › Profiles. Select one there and press Default to keep it.
 
+## Grok Build
+
+There's nothing to copy: Grok Build doesn't load custom themes, but its `terminal` theme
+draws with your terminal's own colors. Set your terminal to Sabino using its section
+above, then in `~/.grok/config.toml`:
+
+    [ui]
+    theme = "terminal"
+
+Restart Grok. It shows Day or Night, whichever your terminal is using. If it stays on
+Grok's default colors, the theme hasn't reached your account yet; turn it on in the same
+file:
+
+    [features]
+    terminal_theme = true
+
+Code blocks use the sixteen terminal colors, so they're simpler than in the editors.
+
 ## Raycast
 
 One click, [Sabino Day](https://themes.ray.so/?version=1&name=Sabino+Day&author=Catalina+Automation&authorUsername=catalina-automation&colors=%23fbf6ec%2C%23fbf6ec%2C%230f1612%2C%238e2152%2C%238e2152%2C%23a8492c%2C%239b5626%2C%238c601f%2C%232f4a3a%2C%232f4459%2C%23756b81%2C%237c4e5e&appearance=light&addToRaycast=)
